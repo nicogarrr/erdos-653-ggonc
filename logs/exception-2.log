@@ -1,0 +1,7 @@
+done 2 0 {'linear incompatible': 1104, 'free 1': 328, 'const eq': 100, 'zero pos': 32, 'nondistinct': 424, 'nonpos': 85, 'gcd const': 93, 'unsat': 2, 'free 0': 408} 0.416
+done 2 1 {'linear incompatible': 696, 'free 0': 940, 'nondistinct': 457, 'const eq': 370, 'zero pos': 48, 'nonpos': 78, 'free 1': 24, 'unsat': 1, 'gcd const': 10} 3.16
+done 2 2 {'free 0': 1268, 'nondistinct': 1016, 'linear incompatible': 159, 'free 1': 64, 'zero pos': 28, 'const eq': 232, 'nonpos': 54, 'gcd const': 2} 5.156
+done 2 3 {'linear incompatible': 870, 'free 0': 1185, 'nondistinct': 577, 'nonpos': 72, 'zero pos': 52, 'const eq': 504, 'free 1': 30, 'gcd const': 10} 4.279
+done 2 4 {'free 1': 140, 'const eq': 936, 'free 0': 2155, 'nondistinct': 1158, 'linear incompatible': 425, 'nonpos': 65, 'gcd const': 54, 'zero pos': 73, 'unsat': 9} 10.563
+done 2 5 {'linear incompatible': 424, 'free 0': 1392, 'nondistinct': 655, 'nonpos': 157, 'free 1': 45, 'zero pos': 28, 'const eq': 586, 'gcd const': 11} 9.368
+Counter({'free 0': 7348, 'nondistinct': 4287, 'linear incompatible': 3678, 'const eq': 2728, 'free 1': 631, 'nonpos': 511, 'zero pos': 261, 'gcd const': 180, 'unsat': 12})

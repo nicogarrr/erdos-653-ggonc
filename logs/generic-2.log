@@ -1,0 +1,13 @@
+1 0 {'incompat': 1840} exceptions 1 nonconst 0 0.04
+1 1 {'incompat': 2152, 'gcd const': 32} exceptions 95 nonconst 0 3.9
+1 2 {'incompat': 1840} exceptions 28 nonconst 0 5.59
+1 3 {'incompat': 2300} exceptions 28 nonconst 0 7.78
+1 4 {'incompat': 1900, 'gcd const': 31, 'same radius': 1} exceptions 169 nonconst 0 14.09
+1 5 {'incompat': 2300} exceptions 106 nonconst 0 20.31
+5 0 {'incompat': 2300} exceptions 1 nonconst 0 20.35
+5 1 {'incompat': 2300} exceptions 28 nonconst 0 22.29
+5 2 {'incompat': 1920, 'gcd const': 12} exceptions 44 nonconst 0 24.02
+5 3 {'incompat': 1840} exceptions 28 nonconst 0 25.78
+5 4 {'incompat': 1840} exceptions 106 nonconst 0 31.42
+5 5 {'incompat': 2144, 'gcd const': 40} exceptions 204 nonconst 0 39.12
+Counter({'incompat': 24676, 'gcd const': 115, 'same radius': 1})

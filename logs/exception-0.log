@@ -1,0 +1,8 @@
+done 0 0 {'free 1': 706, 'gcd const': 254, 'linear incompatible': 451, 'nondistinct': 1332, 'nonpos': 43, 'free 2': 23, 'unit ideal': 18, 'const eq': 86, 'free 0': 1004} 0.742
+done 0 1 {'linear incompatible': 589, 'free 0': 1062, 'nondistinct': 516, 'const eq': 392, 'zero pos': 51, 'nonpos': 114, 'free 1': 21, 'gcd const': 10} 3.837
+done 0 2 {'linear incompatible': 559, 'free 0': 1062, 'nondistinct': 516, 'const eq': 412, 'zero pos': 49, 'nonpos': 96, 'free 1': 21, 'gcd const': 10} 3.931
+models 0 3 2*x - 3 ((0, 2), (0, 3), (1, 2), (1, 3)) [[2, 3, 8, 11, 11, 11, 11, 5, 4, 11, 11, 11, 11], [2, 3, 8, 11, 11, 11, 11, 4, 5, 11, 11, 11, 11]] ['3.0', '(root-obj (+ (* 3 (^ x 2)) (* (- 9) x) 4) 1)', '(root-obj (+ (* 3 (^ x 2)) (* (- 9) x) 4) 2)']
+done 0 3 {'linear incompatible': 660, 'free 1': 131, 'nondistinct': 856, 'free 0': 1120, 'nonpos': 91, 'const eq': 278, 'zero pos': 15, 'gcd const': 8, 'free 2': 1, 'unsat': 4} 4.022
+done 0 4 {'free 1': 131, 'const eq': 1021, 'linear incompatible': 1120, 'nonpos': 82, 'free 0': 2123, 'nondistinct': 1019, 'zero pos': 85, 'gcd const': 43, 'free 2': 1, 'unsat': 5} 13.59
+done 0 5 {'linear incompatible': 1160, 'free 0': 2107, 'nondistinct': 1028, 'free 1': 131, 'const eq': 986, 'nonpos': 103, 'zero pos': 79, 'gcd const': 38, 'unsat': 5, 'free 2': 1} 12.419
+Counter({'free 0': 8478, 'nondistinct': 5267, 'linear incompatible': 4539, 'const eq': 3175, 'free 1': 1141, 'nonpos': 529, 'gcd const': 363, 'zero pos': 279, 'free 2': 26, 'unit ideal': 18, 'unsat': 14})

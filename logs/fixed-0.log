@@ -1,0 +1,25 @@
+done 0 1 {'linear incompatible': 3279, 'free 1': 33, 'const eq': 11, 'nondistinct': 18, 'zero pos': 4} 0.315
+done 0 2 {'linear incompatible': 3279, 'free 1': 33, 'const eq': 11, 'nondistinct': 18, 'zero pos': 4} 0.324
+done 0 4 {'linear incompatible': 3256, 'free 1': 56, 'nondistinct': 40, 'const eq': 10, 'zero pos': 5, 'nonpos': 1} 0.481
+done 0 5 {'linear incompatible': 3256, 'free 1': 56, 'nondistinct': 40, 'const eq': 10, 'zero pos': 5, 'nonpos': 1} 0.518
+done 1 1 {'linear incompatible': 4243, 'free 2': 27, 'const eq': 24, 'free 1': 410, 'nondistinct': 403, 'zero pos': 6, 'unit ideal': 4} 0.585
+done 1 2 {'linear incompatible': 3279, 'free 1': 33, 'const eq': 11, 'nondistinct': 18, 'zero pos': 4} 0.317
+done 1 4 {'linear incompatible': 2704, 'free 1': 56, 'nondistinct': 40, 'const eq': 10, 'zero pos': 5, 'nonpos': 1} 0.436
+done 1 5 {'linear incompatible': 3256, 'free 1': 56, 'nondistinct': 40, 'const eq': 10, 'zero pos': 5, 'nonpos': 1} 0.516
+done 2 1 {'linear incompatible': 3279, 'free 1': 33, 'const eq': 11, 'nondistinct': 18, 'zero pos': 4} 0.321
+done 2 2 {'linear incompatible': 4243, 'free 2': 27, 'const eq': 24, 'free 1': 410, 'nondistinct': 403, 'zero pos': 6, 'unit ideal': 4} 0.605
+done 2 4 {'linear incompatible': 3256, 'free 1': 56, 'nondistinct': 40, 'const eq': 10, 'zero pos': 5, 'nonpos': 1} 0.501
+done 2 5 {'linear incompatible': 2704, 'free 1': 56, 'nondistinct': 40, 'const eq': 10, 'zero pos': 5, 'nonpos': 1} 0.421
+done 3 1 {'linear incompatible': 3291, 'free 1': 21, 'const eq': 7, 'nondistinct': 10, 'zero pos': 4} 0.303
+done 3 2 {'linear incompatible': 3291, 'free 1': 21, 'const eq': 7, 'nondistinct': 10, 'zero pos': 4} 0.323
+done 3 4 {'linear incompatible': 3256, 'free 1': 56, 'nondistinct': 40, 'const eq': 10, 'zero pos': 5, 'nonpos': 1} 0.541
+done 3 5 {'linear incompatible': 3256, 'free 1': 56, 'nondistinct': 40, 'const eq': 10, 'zero pos': 5, 'nonpos': 1} 0.55
+done 4 1 {'linear incompatible': 2739, 'free 1': 21, 'const eq': 7, 'nondistinct': 10, 'zero pos': 4} 0.256
+done 4 2 {'linear incompatible': 3291, 'free 1': 21, 'const eq': 7, 'nondistinct': 10, 'zero pos': 4} 0.306
+done 4 4 {'linear incompatible': 4275, 'free 2': 19, 'const eq': 9, 'free 1': 386, 'nondistinct': 387, 'nonpos': 2, 'unit ideal': 7} 0.703
+done 4 5 {'linear incompatible': 3256, 'free 1': 56, 'nondistinct': 40, 'const eq': 10, 'zero pos': 5, 'nonpos': 1} 0.519
+done 5 1 {'linear incompatible': 3291, 'free 1': 21, 'const eq': 7, 'nondistinct': 10, 'zero pos': 4} 0.333
+done 5 2 {'linear incompatible': 2739, 'free 1': 21, 'const eq': 7, 'nondistinct': 10, 'zero pos': 4} 0.26
+done 5 4 {'linear incompatible': 3256, 'free 1': 56, 'nondistinct': 40, 'const eq': 10, 'zero pos': 5, 'nonpos': 1} 0.509
+done 5 5 {'linear incompatible': 4275, 'free 2': 19, 'const eq': 9, 'free 1': 386, 'nondistinct': 387, 'nonpos': 2, 'unit ideal': 7} 0.675
+Counter({'linear incompatible': 80250, 'free 1': 2410, 'nondistinct': 2112, 'const eq': 252, 'zero pos': 102, 'free 2': 92, 'unit ideal': 22, 'nonpos': 14})

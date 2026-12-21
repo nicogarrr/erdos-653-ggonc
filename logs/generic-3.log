@@ -1,0 +1,7 @@
+2 0 {'incompat': 1840} exceptions 1 nonconst 0 0.04
+2 1 {'incompat': 1840} exceptions 28 nonconst 0 1.56
+2 2 {'incompat': 2152, 'gcd const': 32} exceptions 95 nonconst 0 5.63
+2 3 {'incompat': 2300} exceptions 28 nonconst 0 7.71
+2 4 {'incompat': 2300} exceptions 106 nonconst 0 13.93
+2 5 {'incompat': 1900, 'gcd const': 31, 'same radius': 1} exceptions 169 nonconst 0 20.04
+Counter({'incompat': 12332, 'gcd const': 63, 'same radius': 1})

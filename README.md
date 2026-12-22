@@ -1,6 +1,6 @@
 # An exact value in Erdős Problem 653: g(13) = 10
 
-Draft by **nicogarrr**, 21 December 2026. Computer-assisted proof. This does not settle the asymptotic question or the value of g(12).
+Draft by **nicogarrr**, 21 December 2026. Computer-assisted proof. This result does not settle the asymptotic question. For the separately audited finite result `g(12) = 9`, see the [order-12 proof, exact witness and replay](g12/README.md).
 
 For an n-point set P in the Euclidean plane, let R(z) be the number of distinct distances from z to other points in P, and let g(n) be the largest possible cardinality of {R(z): z in P}. The published lower bound for n=13 is 10. The new part below excludes 11 distinct values for n=13 without a grid, floating point, random starts, or a cut on the size of a radius.
 
